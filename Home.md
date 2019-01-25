@@ -4,8 +4,8 @@ Welcome to the wiki page of _tsst_ module.
 
 ## Usage
 
-- [WIP](.)
+* [WIP](.)
 
 ## Customizations
 
-- [WIP](.)
+* [WIP](.)
